@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --app-bg: #f1f5f9;
+  --app-surface: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--app-bg);
+  color: #0f172a;
+}
+
+.container-hospital {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .container-hospital {
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+  }
+}
+
+@layer utilities {
+  .bg-app-mesh {
+    background-color: #0f172a;
+    background-image:
+      radial-gradient(ellipse 100% 80% at 0% 0%, rgb(13 148 136 / 0.35), transparent 55%),
+      radial-gradient(ellipse 80% 60% at 100% 100%, rgb(6 182 212 / 0.2), transparent 50%),
+      radial-gradient(ellipse 50% 40% at 50% 50%, rgb(15 23 42 / 0.5), transparent);
+  }
+}
